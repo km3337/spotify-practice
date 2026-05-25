@@ -1,5 +1,29 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+
+
+## Prompt
+
+https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html?utm_source=chatgpt.com 
+
+Fetch songs from  itunes search API and build:
+
+loading state
+error state
+dedupe tracks
+group by artist
+collapsible artist sections
+selected song state
+search filter
+responsive layout
+
+Bonus:
+
+debounce search
+sort alphabetically
+persist selected song
+
+
 ## Getting Started
 
 First, run the development server:
